@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m venv venv)",
+      "Bash(venv/bin/pip install *)",
+      "Bash(rm -rf /Users/kanakbisht/FoodItemsTracker/backend/venv)",
+      "Bash(venv/bin/python -c \"import fastapi, sqlalchemy, pydantic; print\\('fastapi', fastapi.__version__, 'sqlalchemy', sqlalchemy.__version__, 'pydantic', pydantic.__version__\\)\")",
+      "Bash(venv/bin/pip freeze *)"
+    ]
+  }
+}
